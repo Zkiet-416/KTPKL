@@ -184,7 +184,7 @@ export class GoodsIssuesService {
               goodsReceiptId: savedReceipt.id,
               productId: rItem.product.id,
               unit: rItem.product.unit || 'cái',
-              quantity: rItem.quantity.toFixed(2),
+              quantity: rItem.quantity,
               unitPrice: rItem.unitPrice.toFixed(2),
               lineTotal: rItem.lineTotal.toFixed(2),
             });
