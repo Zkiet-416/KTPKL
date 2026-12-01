@@ -132,7 +132,7 @@ BEGIN
         ProductId INT NOT NULL,
         Unit NVARCHAR(30) NOT NULL,
         UnitPrice DECIMAL(18,2) NOT NULL CONSTRAINT CK_GoodsReceiptDetails_UnitPrice CHECK (UnitPrice >= 0),
-        Quantity DECIMAL(12,2) NOT NULL CONSTRAINT CK_GoodsReceiptDetails_Quantity CHECK (Quantity > 0),
+        Quantity INT NOT NULL CONSTRAINT CK_GoodsReceiptDetails_Quantity CHECK (Quantity > 0),
         LineTotal DECIMAL(18,2) NOT NULL,
         CONSTRAINT FK_GoodsReceiptDetails_Receipts FOREIGN KEY (GoodsReceiptId) REFERENCES dbo.GoodsReceipts(Id) ON DELETE CASCADE,
         CONSTRAINT FK_GoodsReceiptDetails_Products FOREIGN KEY (ProductId) REFERENCES dbo.Products(Id)
