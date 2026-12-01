@@ -25,12 +25,10 @@ export class GoodsReceiptDetail {
   unitPrice!: string;
 
   @Column({
-    name: 'Quantity',
-    type: 'decimal',
-    precision: 12,
-    scale: 2,
-  })
-  quantity!: string;
+  name: 'Quantity',
+  type: 'int',
+})
+quantity!: number;
 
   @Column({
     name: 'LineTotal',

@@ -29,8 +29,8 @@ export class GoodsReceiptProductDto {
   @ApiProperty({ example: 'cái' })
   unit!: string;
 
-  @ApiProperty({ example: '10.00', description: 'Số lượng nhập' })
-  quantity!: string;
+  @ApiProperty({ example: 10, description: 'Số lượng nhập' })
+  quantity!: number;
 
   @ApiProperty({ example: '50000.00', description: 'Đơn giá nhập' })
   unitPrice!: string;
